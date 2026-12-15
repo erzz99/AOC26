@@ -1,0 +1,21 @@
+# PyCharm
+.idea/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache / build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Secrets / local config
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
