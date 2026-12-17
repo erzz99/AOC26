@@ -3,11 +3,11 @@ from collections import Counter
 colors = { 'r' : 1, 'o' : 2, 'y' : 3, 'g' : 4, 'b' : 5, 'v' : 6 }
 flipped = { v : k for k, v in colors.items()}
 
-def read_input(path):
+def read_input(path: str) -> str:
     with open(path, "r") as f:
         return "".join(f.read().split())
 
-def evaluate_result(s, i):
+def evaluate_result(s: str, i: int) -> int:
     if colors[s] == i:
         return 6
     elif colors[s] > i:
@@ -17,7 +17,7 @@ def evaluate_result(s, i):
         steps = 6 - (i - colors[s])
         return steps
 
-def total_distance_travelled(input_str):
+def total_distance_travelled(input_str : str ) -> int:
     result = 0
     # initialize i = 1 because we always start from red
     i = 1
@@ -29,7 +29,7 @@ def total_distance_travelled(input_str):
 
     return result
 
-def max_possible_distance(input_str):
+def max_possible_distance(input_str: str) -> int:
     str_occurrences = Counter(input_str)
     i = 1
     curr = 1

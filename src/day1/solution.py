@@ -1,11 +1,11 @@
 import heapq
 from collections import Counter
 
-def get_input(path):
+def get_input(path: str) -> list[str]:
     with open(path, "r") as f:
         return f.read().splitlines()
 
-def multiply_values(list_nums):
+def multiply_values(list_nums) -> int:
     result = int(list_nums[0][0])
     for val in range(1, len(list_nums)):
         result = result * int(list_nums[val][0])
